@@ -1,0 +1,1 @@
+r"C:/Users/SHUN/Documents/GitHub/puroguraminguouyou/open-cv/ex0.png"
